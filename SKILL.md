@@ -24,6 +24,14 @@ description: 处理 GitHub issues、排查和复现 bug、提交或更新 PR、L
 
 - commit、PR、issue、内核补丁（含正文、`---` 下方备注及 cover letter）、评论和发布内容不得添加任何 AI 工具、bot 或代理协助说明与署名（包括 `Co-authored-by`、`Assisted-by`、"AI tools assisted..."、"Generated with..." 等）
 
+## ECA 条款（不受理）
+
+- 目标项目要求签署 Eclipse Contributor Agreement（ECA）时，不受理该项目的 issue 或 PR
+- 开始处理前检查仓库的 CONTRIBUTING、贡献指南、issue 与 PR 模板、项目章程及其中链接的贡献政策，确认是否要求 ECA
+- 确认要求 ECA 后，不进行复现、不修改代码、不提交 commit、不创建或更新 PR、不在上游发表任何评论或回复，仅向用户报告该 issue 因项目要求 ECA 而未被受理
+- 无法确认是否要求 ECA 时先向用户报告，不得自行假定不需要 ECA
+- 该限制同样适用于关联 issue、PR 评审、CI 跟进及其他上游互动
+
 ## 仓库位置
 
 - 克隆的代码仓库优先放在移动硬盘 P600，路径使用 `/Volumes/P600/<repo>`。

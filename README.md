@@ -11,6 +11,7 @@ A [pi](https://github.com/badlogic/pi-mono) skill for handling GitHub issues, bu
 - Minimal, targeted regression tests only
 - Pre-PR checks: tests, format, lint, compatibility, final diff review
 - CI failure triage instead of skipping or hand-waving failures
+- ECA policy: issues and PRs in projects that require the Eclipse Contributor Agreement (ECA) are not handled
 - Linux kernel workflow: b4 mbox/lore review, Colima + QEMU repro with KASAN and lockdep, `W=1` builds, checkpatch and `b4 prep --check`, `b4 send`, and vN reroll follow-up
 - Delivery report format: commit SHAs, exact commands with results, local vs CI, and open blockers
 
